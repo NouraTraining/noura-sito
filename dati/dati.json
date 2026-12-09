@@ -1,0 +1,490 @@
+{
+ "CHECKUP_FASI": [
+  {
+   "da": 0,
+   "a": 30,
+   "nome": "Anamnesi",
+   "testo": "Un professionista in Scienze Motorie raccoglie la tua storia, gli obiettivi, eventuali sintomi, dolori o limiti."
+  },
+  {
+   "da": 30,
+   "a": 60,
+   "nome": "Test funzionali",
+   "testo": "Mobilità, postura, controllo motorio e forza generale. Test sicuri, progressivi, adatti alla tua condizione."
+  },
+  {
+   "da": 60,
+   "a": 120,
+   "nome": "Nutrizionista e osteopata",
+   "testo": "Abitudini alimentari e bisogni energetici. Valutazione posturale e funzionale per trovare blocchi e compensi."
+  }
+ ],
+ "CHECKUP_PARAMETRI": [
+  "Mobilità",
+  "Postura",
+  "Forza generale",
+  "Resistenza",
+  "Equilibrio",
+  "Respiro",
+  "Funzioni cognitive"
+ ],
+ "CONTATTI": {
+  "telefono": "+39 331 808 4012",
+  "telefonoHref": "tel:+393318084012",
+  "whatsapp": "393318084012",
+  "email": "info@noura.training",
+  "indirizzo": "Via Torrebianca 35",
+  "cap": "34122 Trieste",
+  "mappa": "https://www.google.com/maps/search/?api=1&query=Noura+Via+Torrebianca+35+Trieste",
+  "instagram": "https://www.instagram.com/noura_training/",
+  "facebook": "https://www.facebook.com/noura.training",
+  "privacy": "https://noura.training/privacy-policy/",
+  "cookie": "https://noura.training/cookie-policy/"
+ },
+ "DOMANDE": [
+  {
+   "d": "Come capisco qual è il percorso adatto a me?",
+   "r": "Con il checkup iniziale: un'équipe di professionisti valuta in modo completo il tuo stato di benessere e costruisce la base del tuo percorso."
+  },
+  {
+   "d": "Quanti percorsi esistono?",
+   "r": "Tre, con continuità e profondità diverse. Mensile: 12 sessioni, con checkup iniziale obbligatorio, per iniziare e capire come reagisce il tuo corpo. Semestrale: per costruire progressione e risultati nel medio periodo. Annuale: il formato più completo, per una routine stabile. Tutti si personalizzano a partire dai dati del checkup."
+  },
+  {
+   "d": "Le sessioni sono individuali?",
+   "r": "Sì. Ogni sessione è 1:1 con il tuo Precision Trainer, per garantire controllo del movimento, progressione costante e un lavoro davvero personale."
+  },
+  {
+   "d": "Quante volte devo allenarmi alla settimana?",
+   "r": "Dipende dal percorso e dalla tua vita. Di base si lavora tra 1 e 3 sessioni a settimana, calibrate sulla tua disponibilità reale."
+  },
+  {
+   "d": "Posso usare un solo servizio?",
+   "r": "Sì. Puoi venire per l'allenamento, per l'alimentazione, per un dolore o per i massaggi, oppure combinare i servizi."
+  },
+  {
+   "d": "C'è un tempo massimo per usare i pacchetti?",
+   "r": "I percorsi hanno una tolleranza per imprevisti o periodi in cui non puoi allenarti: 2 mesi in tutto per i semestrali, 1 mese per gli annuali. Ogni caso si gestisce con buon senso, così il percorso resta flessibile senza perdere continuità."
+  },
+  {
+   "d": "C'è un'età minima o massima?",
+   "r": "Il percorso si adatta a ogni fase della vita adulta: conta la tua condizione di partenza, non l'età."
+  },
+  {
+   "d": "Come misurate i progressi?",
+   "r": "Con check periodici, la ripetizione dei test iniziali, feedback settimanali e l'aggiornamento continuo della tua cartella personale."
+  },
+  {
+   "d": "Posso allenarmi anche fuori da Noura?",
+   "r": "Sì. Se vuoi, il tuo trainer inserisce sessioni o routine autonome nella programmazione."
+  },
+  {
+   "d": "Cosa mi serve per allenarmi?",
+   "r": "Solo tu. Trovi asciugamani puliti e l'occorrente per il dopo allenamento, con i prodotti del laboratorio erboristico The Officinal. L'abbigliamento personalizzato è disponibile a parte."
+  }
+ ],
+ "METODO": [
+  {
+   "n": 1,
+   "nome": "Basi",
+   "titolo": "Costruiamo le basi",
+   "parole": "Tecnica, controllo, consapevolezza",
+   "testo": "Ogni percorso inizia da qui. Si lavora sulla funzionalità, si correggono gli schemi motori, si crea stabilità.",
+   "chiusa": "Prima della performance, serve solidità."
+  },
+  {
+   "n": 2,
+   "nome": "Energia",
+   "titolo": "Bilanciamo l'energia",
+   "parole": "Qualità, equilibrio, consapevolezza",
+   "testo": "Si costruiscono abitudini sostenibili, si ottimizza il metabolismo, si sostiene il cambiamento.",
+   "chiusa": "Prima dei numeri, viene l'equilibrio."
+  },
+  {
+   "n": 3,
+   "nome": "Equilibrio",
+   "titolo": "Ripristiniamo l'equilibrio",
+   "parole": "Ascolto, tecnica, precisione",
+   "testo": "Si interviene su dolore e compensi. Si migliora la mobilità, si favorisce il recupero, si ristabilisce l'equilibrio.",
+   "chiusa": "Senza recupero non c'è evoluzione."
+  }
+ ],
+ "MOTIVI": [
+  "Allenarmi meglio",
+  "Tornare a muovermi bene",
+  "Nutrizione",
+  "Osteopatia o massaggi",
+  "Non lo so ancora"
+ ],
+ "NAV": [
+  {
+   "href": "#uno-a-uno",
+   "label": "Uno a uno"
+  },
+  {
+   "href": "#metodo",
+   "label": "Metodo"
+  },
+  {
+   "href": "#checkup",
+   "label": "Checkup"
+  },
+  {
+   "href": "#servizi",
+   "label": "Servizi"
+  },
+  {
+   "href": "#studio",
+   "label": "Studio"
+  },
+  {
+   "href": "#team",
+   "label": "Team"
+  },
+  {
+   "href": "#domande",
+   "label": "Domande"
+  }
+ ],
+ "ORARI": [
+  {
+   "giorni": "Lunedì a venerdì",
+   "ore": "6:00 · 21:00"
+  },
+  {
+   "giorni": "Sabato",
+   "ore": "7:00 · 13:00"
+  },
+  {
+   "giorni": "Domenica",
+   "ore": "chiuso"
+  }
+ ],
+ "PERSONE": [
+  {
+   "id": "andrea-coslovich",
+   "nome": "Andrea Coslovich",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-andrea-coslovich",
+   "bio": [
+    "Lavoro come personal trainer da Noura, unendo le competenze da chinesiologo all'esperienza sul campo. Seguo un approccio scientifico, progressivo e misurabile, guidando le persone a sviluppare consapevolezza del proprio corpo e a superare i propri limiti in modo strutturato.",
+    "Mi concentro sull'efficienza del gesto motorio e sulla cura dei dettagli tecnici, adattando ogni percorso alle reali esigenze della persona per ottenere risultati concreti e duraturi."
+   ]
+  },
+  {
+   "id": "barbara-bossi",
+   "nome": "Barbara Bossi",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-barbara-bossi",
+   "bio": [
+    "Il mio passato da atleta professionista mi ha insegnato disciplina e ascolto del corpo, esperienze e valori che condivido in ogni percorso. Seguo un approccio progressivo, sempre orientato all'efficienza del gesto motorio, accompagnando ogni persona con metodo e cura.",
+    "Il mio punto di forza è la capacità di adattare ogni percorso grazie all'esperienza maturata nello studio delle scienze della nutrizione e del movimento. Guido e sostengo chi si allena con metodo e continuità, valorizzando il percorso individuale e la crescita nel tempo."
+   ]
+  },
+  {
+   "id": "lino-innocenti",
+   "nome": "Lino Innocenti",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-lino-innocenti",
+   "bio": [
+    "Lavoro sullo sviluppo della forza e sulla qualità del movimento attraverso un approccio scientifico, progressivo e orientato alla misurazione dei risultati. Ho una naturale attenzione all'ordine, alla precisione tecnica e alla lettura dei dettagli posturali e comportamentali.",
+    "Porto chiarezza, ascolto e capacità di osservare e semplificare, guidando ogni persona in un percorso sostenibile, consapevole e realmente coerente ai suoi obiettivi."
+   ]
+  },
+  {
+   "id": "marco-bellussi",
+   "nome": "Marco Bellussi",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-marco-bellussi",
+   "bio": [
+    "Sono nel team Noura per aiutare le persone a ritrovare forma e benessere con metodo e continuità. Il mio percorso di studi mi ha insegnato quanto il miglioramento fisico possa favorire crescita personale e benessere mentale.",
+    "Lavoro per far vivere ogni allenamento come uno spazio di sfogo, per uscire sempre stanchi ma felici. Seguo ogni cliente con cura per ottenere risultati concreti, frutto di un lavoro ben strutturato e sostenibile nel tempo."
+   ]
+  },
+  {
+   "id": "lorenzo-cassara",
+   "nome": "Lorenzo Cassarà",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-lorenzo-cassara",
+   "bio": [
+    "Lavoro come personal trainer con un approccio scientifico, progressivo e misurabile, con particolare attenzione al calisthenics e allo sviluppo dell'atleticità attraverso i principi dello strength and conditioning.",
+    "L'esperienza sul campo mi ha insegnato a riconoscere ciò di cui ogni corpo ha realmente bisogno per muoversi meglio e diventare più forte. Mi impegno a guidare ogni persona con metodo, attenzione e continuità, rispettando i tempi e il percorso individuale."
+   ]
+  },
+  {
+   "id": "yulia-podoprigora",
+   "nome": "Yulia Podoprigora",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-yulia-podoprigora",
+   "bio": [
+    "Da sei anni lavoro come personal trainer e da due faccio parte del team Noura. Ho scelto questa professione perché credo davvero nel potere dell'allenamento di cambiare la vita: rendere le persone più forti, più sicure e con più energia per ciò che amano fare.",
+    "Il mio punto di forza è l'attenzione ai dettagli: ogni scelta è pensata e personalizzata. Adotto un approccio basato sulle ultime ricerche scientifiche, unite a competenze tecniche e supporto umano."
+   ]
+  },
+  {
+   "id": "matteo-franforte",
+   "nome": "Matteo Franforte",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-matteo-franforte",
+   "bio": [
+    "Mi dedico a sostenere l'evoluzione personale dei miei clienti con un approccio misurabile e umano. L'empatia mi permette di comprendere a fondo le esigenze di ognuno e di concentrarmi sugli obiettivi per raggiungere risultati concreti.",
+    "Guido ogni persona nel proprio percorso, incoraggiandola a scoprire il proprio potenziale attraverso metodo, ascolto e continuità."
+   ]
+  },
+  {
+   "id": "davide-piasentier",
+   "nome": "Davide Piasentier",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-davide-piasentier",
+   "bio": [
+    "Lavoro con l'approccio scientifico Noura, misurabile e progressivo, mettendo al centro l'ascolto e le esigenze reali della persona in ogni sessione. Porto attenzione alla qualità del movimento e alla chiarezza nella comunicazione, fondamentali per far sentire le persone sicure e coinvolte.",
+    "Accompagno ogni percorso con responsabilità, simpatia e una sana leggerezza, adattando il lavoro ai cambiamenti della persona senza forzature ma anche senza scorciatoie."
+   ]
+  },
+  {
+   "id": "ginevra-curriale",
+   "nome": "Ginevra Curriale",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "bio": [
+    "Sono personal trainer e laureanda in Scienze Motorie, un percorso che unisce la mia esperienza nel mondo dell'attività fisica alla voglia di approfondire e migliorarmi. Ho scelto questo lavoro perché credo che prendersi cura del proprio corpo attraverso il movimento contribuisca davvero al benessere fisico e mentale.",
+    "Il mio approccio è personalizzato e attento ai dettagli, costruito sulle esigenze e sugli obiettivi della persona, con metodo, cura e continuità."
+   ]
+  },
+  {
+   "id": "matteo-bari",
+   "nome": "Matteo Bari",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "foto": "p-matteo-bari",
+   "bio": [
+    "Faccio parte del team Noura perché ne condivido i valori di crescita, sostenibilità e passione. Parto dall'analisi delle esigenze di ognuno e unisco le basi teoriche e accademiche all'efficacia della pratica.",
+    "Questo si traduce in movimenti efficienti e in una programmazione su misura, pensata per costruire basi solide e utili nella vita di tutti i giorni."
+   ]
+  },
+  {
+   "id": "manuel-zaverl",
+   "nome": "Manuel Zaverl",
+   "ruolo": "Personal Trainer",
+   "gruppo": "trainer",
+   "bio": [
+    "Accompagno le persone verso i propri obiettivi con una programmazione precisa e un allenamento basato sulle evidenze scientifiche. Laureato in Scienze Motorie e specializzato nell'allenamento della forza, considero ogni percorso unico.",
+    "L'esperienza da atleta ha consolidato il mio approccio: disciplina, metodo e costanza. Il mio obiettivo è sviluppare forza, movimento e performance con un lavoro progressivo, misurabile e sostenibile nel tempo."
+   ]
+  },
+  {
+   "id": "claudia-natalini",
+   "nome": "Claudia Natalini",
+   "ruolo": "Director of Education & Brand Strategy",
+   "gruppo": "trainer",
+   "foto": "p-claudia-natalini",
+   "bio": [
+    "Partecipo con passione alla costruzione del metodo Noura, trasformando ogni esperienza in un percorso di movimento e benessere pensato per le persone.",
+    "La mia missione è formare trainer capaci di trasmettere cura, qualità e consapevolezza, creando una rete che porti nella quotidianità un nuovo modo di sentirsi bene."
+   ]
+  },
+  {
+   "id": "tommaso-ciprian",
+   "nome": "Tommaso Ciprian",
+   "ruolo": "Director of Method & Product Development",
+   "gruppo": "trainer",
+   "foto": "p-tommaso-ciprian",
+   "bio": [
+    "Lavoro con passione integrando movimento, forza e sistema nervoso. Per me il dettaglio è fondamentale: osservare come una persona respira, si muove e reagisce mi permette di capire davvero ciò di cui ha bisogno.",
+    "Accompagno ogni persona con attenzione, chiarezza e continuità, costruendo insieme le condizioni migliori per un percorso efficace e sostenibile verso il cambiamento e i propri obiettivi."
+   ]
+  },
+  {
+   "id": "sofia-carlevaris",
+   "nome": "Sofia Carlevaris",
+   "ruolo": "Nutrizionista",
+   "gruppo": "specialisti",
+   "foto": "p-sofia-carlevaris",
+   "bio": [
+    "Lavoro come nutrizionista da Noura con un metodo fondato su evidenze scientifiche, monitoraggio costante e passi graduali, integrando sempre la valutazione clinica e l'ascolto della persona.",
+    "Il mio punto di forza è saper leggere ciò che emerge dalle abitudini e dai segnali fisiologici, traducendolo in strategie alimentari concrete e sostenibili."
+   ]
+  },
+  {
+   "id": "federico-pruonto",
+   "nome": "Federico Pruonto",
+   "ruolo": "Osteopata",
+   "gruppo": "specialisti",
+   "foto": "p-federico-pruonto",
+   "bio": [
+    "Lavoro nel team Noura per integrare valutazione, trattamento e programmazione terapeutica con un approccio basato sulle evidenze. Do molta importanza all'analisi e considero l'ascolto un passaggio centrale, perché da lì spesso emergono le reali difficoltà della persona.",
+    "Sostengo ogni fase del percorso con sincerità e responsabilità, mettendo sempre al centro la salute della persona."
+   ]
+  },
+  {
+   "id": "alex-morsellino",
+   "nome": "Alex Morsellino",
+   "ruolo": "Co-Founder",
+   "gruppo": "founder",
+   "foto": "p-alex-morsellino",
+   "bio": [
+    "Sono Co-Founder di Noura e lavoro per sviluppare una nuova cultura del benessere basata su metodo, responsabilità e crescita continua. Credo in un approccio scientifico e profondamente umano, capace di trasformare identità e abitudini nel tempo.",
+    "Il mio obiettivo è guidare il team verso un'eccellenza professionale e personale che permetta a Noura di generare un impatto concreto e sostenibile per ogni persona che ne fa parte."
+   ]
+  },
+  {
+   "id": "federico-conforti",
+   "nome": "Federico Conforti",
+   "ruolo": "Co-Founder",
+   "gruppo": "founder",
+   "foto": "p-federico-conforti",
+   "bio": [
+    "Sono Federico, Co-Founder di Noura, ex rugbista professionista. Lo sport mi ha insegnato che il corpo non mente: ciò che alleni diventa identità. Per me la forza è culturale, non solo fisica, e allenarsi significa evolvere come persone.",
+    "Credo nel potenziale di ciascuno, ma richiede disciplina e confronto reale. In Noura i valori si agiscono, non si dichiarano."
+   ]
+  }
+ ],
+ "QUANDO": [
+  "Mattina",
+  "Pomeriggio",
+  "Sera",
+  "Sabato"
+ ],
+ "SERVIZI": [
+  {
+   "n": 1,
+   "nome": "Precision Training",
+   "chi": "1:1 con il tuo trainer",
+   "testo": "Un metodo che parte dai dati e dalla qualità del movimento. Ogni sessione è costruita sulla tua mobilità, sulla tua forza reale e sulle risposte del tuo corpo, per allenarti meglio e in sicurezza.",
+   "img": "/assets/img/precision-520.webp",
+   "srcSet": "/assets/img/precision-520.webp 520w, /assets/img/precision-900.webp 900w",
+   "w": 520,
+   "h": 609
+  },
+  {
+   "n": 2,
+   "nome": "Rieducazione motoria",
+   "chi": "test e progressioni",
+   "testo": "Si riparte dai movimenti fondamentali. Test mirati, esercizi controllati e progressioni semplici recuperano mobilità, coordinazione e schemi motori persi nel tempo.",
+   "img": "/assets/img/rieducazione-520.webp",
+   "srcSet": "/assets/img/rieducazione-520.webp 520w, /assets/img/rieducazione-728.webp 728w",
+   "w": 520,
+   "h": 573
+  },
+  {
+   "n": 3,
+   "nome": "Nutrizione",
+   "chi": "con la nutrizionista",
+   "testo": "Un percorso che parte dalle tue abitudini per arrivare a scelte alimentari consapevoli e sostenibili: organizzare i pasti, capire i bisogni energetici, migliorare il rapporto con il cibo.",
+   "img": "/assets/img/consulenza-520.webp",
+   "srcSet": "/assets/img/consulenza-520.webp 520w, /assets/img/consulenza-1000.webp 1000w",
+   "w": 520,
+   "h": 347
+  },
+  {
+   "n": 4,
+   "nome": "Osteopatia",
+   "chi": "con l'osteopata",
+   "testo": "Un approccio funzionale che osserva come si muove il corpo e come lavorano insieme le sue strutture. Tecniche manuali mirate per equilibrio, mobilità e gesti quotidiani.",
+   "img": "/assets/img/osteopatia-520.webp",
+   "srcSet": "/assets/img/osteopatia-520.webp 520w, /assets/img/osteopatia-900.webp 900w, /assets/img/osteopatia-1400.webp 1400w",
+   "w": 520,
+   "h": 347
+  },
+  {
+   "n": 5,
+   "nome": "Massaggi",
+   "chi": "recupero",
+   "testo": "Un lavoro mirato sul corpo per rilascio, leggerezza e recupero. Tecniche manuali specifiche sciolgono le tensioni e sostengono il percorso di allenamento.",
+   "img": "/assets/img/massaggi-520.webp",
+   "srcSet": "/assets/img/massaggi-520.webp 520w, /assets/img/massaggi-1000.webp 1000w",
+   "w": 520,
+   "h": 347
+  }
+ ],
+ "STANZE": [
+  {
+   "nome": "La palestra",
+   "testo": "Qui il movimento diventa intenzione. 320 m² con attrezzature Technogym di ultima generazione, luci e silenzi che aiutano la concentrazione.",
+   "img": "/assets/img/palestra-1000.webp",
+   "srcSet": "/assets/img/palestra-800.webp 800w, /assets/img/palestra-1000.webp 1000w",
+   "w": 1000,
+   "h": 667
+  },
+  {
+   "nome": "Il foyer",
+   "testo": "Il viaggio inizia qui. Caffè selezionato, tè naturali, barrette: un piccolo rito per iniziare nelle condizioni migliori.",
+   "img": "/assets/img/foyer-800.webp",
+   "srcSet": "/assets/img/foyer-800.webp 800w, /assets/img/foyer-1000.webp 1000w",
+   "w": 800,
+   "h": 534
+  },
+  {
+   "nome": "Gli studi",
+   "testo": "Osteopata, nutrizionista, massaggiatrice: tre ambienti pensati per farti sentire ascoltato e accolto.",
+   "img": "/assets/img/osteopatia-900.webp",
+   "srcSet": "/assets/img/osteopatia-900.webp 900w, /assets/img/osteopatia-1400.webp 1400w",
+   "w": 900,
+   "h": 600
+  },
+  {
+   "nome": "La sauna",
+   "testo": "Solo per gli iscritti: recupero fisico, rilascio delle tensioni, rigenerazione. La parentesi di calma che chiude il cerchio."
+  },
+  {
+   "nome": "Gli spogliatoi",
+   "testo": "Tre docce uomo, tre docce donna, prodotti selezionati insieme a Essenze, asciugamani sempre disponibili.",
+   "img": "/assets/img/spogliatoio-800.webp",
+   "srcSet": "/assets/img/spogliatoio-800.webp 800w, /assets/img/spogliatoio-1000.webp 1000w",
+   "w": 800,
+   "h": 534
+  }
+ ],
+ "STUDIO_NUMERI": [
+  {
+   "cifra": "400",
+   "unita": "m²",
+   "testo": "attrezzati con macchine Technogym"
+  },
+  {
+   "cifra": "320",
+   "unita": "m²",
+   "testo": "dedicati all'allenamento"
+  },
+  {
+   "cifra": "3",
+   "unita": "",
+   "testo": "studi per gli specialisti"
+  },
+  {
+   "cifra": "1",
+   "unita": "",
+   "testo": "sauna riservata agli iscritti"
+  }
+ ],
+ "UNO_A_UNO": [
+  {
+   "voce": "La sessione",
+   "testo": "Ogni ora è 1:1 con il tuo Precision Trainer: controllo del movimento, progressione costante, un lavoro davvero personale."
+  },
+  {
+   "voce": "Il programma",
+   "testo": "Niente schede standard. Progressioni misurate, costruite sulla tua mobilità, sulla tua forza reale e sulle risposte del tuo corpo."
+  },
+  {
+   "voce": "La frequenza",
+   "testo": "Tra una e tre sessioni a settimana, calibrate sul tempo che hai davvero."
+  },
+  {
+   "voce": "La cartella",
+   "testo": "Test iniziali, check periodici, feedback ogni settimana. Tutto confluisce nella tua cartella personale, aggiornata a ogni fase."
+  },
+  {
+   "voce": "Il trainer",
+   "testo": "110 ore di formazione interna all'anno per ogni trainer, più 40 di crescita personale: movimento, forza, metodo, ascolto."
+  }
+ ]
+}
