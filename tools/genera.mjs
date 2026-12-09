@@ -27,11 +27,24 @@ const marchio = leggi("assets/img/logo.svg")
   .replace("<svg ", '<svg aria-hidden="true" focusable="false" ')
   .trim();
 
-// Icone a tratto, 20×20 a 1,5 (vocabolario di Alex).
-const ICONA_PAUSA =
-  '<svg class="i-pausa" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7 4.5v11M13 4.5v11"/></svg>';
-const ICONA_AVVIA =
-  '<svg class="i-avvia" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6.5 4.5v11l9-5.5z"/></svg>';
+// Logo Technogym (Wikimedia Commons, «Technogym Logo.svg»), a un colore: il fondo giallo prende il colore della carta.
+const technogym = leggi("assets/img/technogym.svg")
+  .replace(/<!--[\s\S]*?-->\s*/, "")
+  .replace(/fill="#F4E116"/gi, 'class="tg-fondo"')
+  .replace("<svg ", '<svg role="img" aria-label="Technogym" focusable="false" ')
+  .trim();
+
+// Le foto dello studio del 09/12/2026, ritoccate con Seedream e tagliate qui (tools/foto-studio.py):
+// q-<nome> quadrate per l'oblò, s-<nome> 3:2 per lo studio.
+const tonda = (nome, pos = "50% 50%") => ({
+  img: `assets/img/q-${nome}-1000.webp`,
+  srcset: [640, 1000, 1400].map((w) => `assets/img/q-${nome}-${w}.webp ${w}w`).join(", "),
+  pos,
+});
+const larga = (nome) => ({
+  img: rel(`/assets/img/s-${nome}-1400.webp`),
+  srcSet: [800, 1400].map((w) => `assets/img/s-${nome}-${w}.webp ${w}w`).join(", "),
+});
 
 const NAV = [
   ["#ora", "Un'ora"],
@@ -44,55 +57,24 @@ const NAV = [
 ];
 const navLista = NAV.map(([h, t]) => `<li><a href="${h}">${t}</a></li>`).join("");
 
-// 1. L'ora: cinque domande della veste di Alex, con i testi del sito attuale.
+// 1. L'ora: cinque domande della veste di Alex, con i testi del sito attuale. Nell'oblò, l'ora attraversa lo studio:
+// dall'ingresso al tavolo, alla parete col goniometro, alla sala, alla lavagna dei test, e di nuovo fuori.
 const ORA = [
-  { media: { video: "media/ora/trainer", pos: "50% 28%" } },
-  {
-    q: "Chi sono oggi?",
-    voce: "La cartella",
-    testo: voce("La cartella"),
-    media: { video: "media/ora/ascolto", pos: "50% 44%" },
-  },
-  {
-    q: "Come sta il mio corpo?",
-    voce: "Il programma",
-    testo: voce("Il programma"),
-    media: { video: "media/ora/misura", pos: "50% 36%" },
-  },
-  {
-    q: "Come mi sento?",
-    voce: "La sessione",
-    testo: voce("La sessione"),
-    media: { video: "media/ora/sostegno", pos: "50% 42%" },
-  },
-  {
-    q: "Come sto cambiando?",
-    voce: "Il metodo",
-    metodo: d.METODO,
-    media: {
-      img: "assets/img/hero-960.webp",
-      srcset: "assets/img/hero-640.webp 640w, assets/img/hero-960.webp 960w, assets/img/hero-1400.webp 1400w",
-      pos: "45% 40%",
-    },
-  },
+  { media: tonda("ingresso") },
+  { q: "Chi sono oggi?", voce: "La cartella", testo: voce("La cartella"), media: tonda("tavolo") },
+  { q: "Come sta il mio corpo?", voce: "Il programma", testo: voce("Il programma"), media: tonda("goniometro") },
+  { q: "Come mi sento?", voce: "La sessione", testo: voce("La sessione"), media: tonda("volta") },
+  { q: "Come sto cambiando?", voce: "Il metodo", metodo: d.METODO, media: tonda("lavagna") },
   {
     q: "Cosa faccio adesso?",
     voce: "Fuori dallo studio",
     testo: `${voce("La frequenza")} ${risposta("Posso allenarmi anche fuori")}`,
-    media: {
-      img: "assets/img/macchina-900.webp",
-      srcset: "assets/img/macchina-520.webp 520w, assets/img/macchina-900.webp 900w",
-      pos: "50% 40%",
-    },
+    media: tonda("uscita"),
   },
 ];
 
-const figura = (m, i) => {
-  const cl = i === 0 ? ' class="attivo"' : "";
-  if (m.video)
-    return `<figure${cl}><video muted loop playsinline preload="${i === 0 ? "auto" : "none"}" poster="${m.video}.jpg" width="720" height="1280" style="object-position:${m.pos}"><source src="${m.video}.mp4" type="video/mp4"></video></figure>`;
-  return `<figure${cl}><img src="${m.img}" srcset="${m.srcset}" sizes="(min-width: 900px) 40vw, 46vh" alt=""${dim(m.img)} loading="lazy" style="object-position:${m.pos}"></figure>`;
-};
+const figura = (m, i) =>
+  `<figure${i === 0 ? ' class="attivo"' : ""}><img src="${m.img}" srcset="${m.srcset}" sizes="(min-width: 900px) min(44vw, 82svh), 40svh" alt=""${dim(m.img)}${i === 0 ? ' fetchpriority="high"' : ' loading="lazy"'} style="object-position:${m.pos}"></figure>`;
 
 const R_ARCO = 96;
 const C_ARCO = 2 * Math.PI * R_ARCO;
@@ -130,7 +112,6 @@ const sezOra = `<section class="ora" id="ora" aria-labelledby="ora-t" data-ora>
 <div class="ora-corpo">
 <div class="ora-palco">
 <div class="quadrante" aria-hidden="true">${ghiera}<div class="oblo">${ORA.map((c, i) => figura(c.media, i)).join("")}</div></div>
-<button type="button" class="ferma" aria-label="Ferma i video">${ICONA_PAUSA}${ICONA_AVVIA}</button>
 </div>
 <div class="ora-testi">
 <div class="capitolo apertura attivo" data-capitolo>
@@ -250,28 +231,54 @@ const sezServizi = `<section class="sezione" id="servizi" aria-labelledby="servi
 ${sezTesta(3, "servizi", "Servizi")}
 <p class="t-lead">${esc(risposta("Posso usare un solo servizio").replace(/^Sì\. /, ""))}</p>
 <ol class="servizi">${d.SERVIZI.map(
-  (s) => `<li class="servizio"><span class="t-num">${s.n}</span><div><h3>${esc(s.nome)}</h3><p class="voce">${esc(s.chi)}</p><p>${esc(s.testo)}</p></div><img src="${rel(s.img)}" srcset="${rel(s.srcSet)}" sizes="(min-width: 900px) 36vw, 90vw" alt=""${dim(s.img)} loading="lazy"></li>`,
+  (s) => `<li class="servizio"><span class="t-num">${s.n}</span><div><h3>${esc(s.nome)}</h3><p class="voce">${esc(s.chi)}</p><p>${esc(s.testo)}</p></div><img src="${rel(s.img)}" srcset="${rel(s.srcSet)}" sizes="(min-width: 900px) 320px, 90vw" alt=""${dim(s.img)} loading="lazy"></li>`,
 ).join("")}</ol>
 </section>`;
 
-// 5. Lo studio.
-const stanze = [...d.STANZE.filter((s) => s.img), ...d.STANZE.filter((s) => !s.img)];
+// 5. Lo studio: gli spazi (con le foto nuove dove ci sono) e l'attrezzatura.
+const stanza = (nome) => d.STANZE.find((s) => s.nome === nome);
+const SPAZI = [
+  { nome: "La sala grande", testo: stanza("La palestra").testo, ...larga("sala") },
+  {
+    nome: "La sala con la volta",
+    testo: "Rack, una colonna ai cavi, manubri e la parete degli attrezzi piccoli. Sul muro, il goniometro.",
+    ...larga("volta"),
+  },
+  { nome: "L'ingresso", testo: "Il banco dell'accoglienza, sotto l'insegna. Da qui si va al foyer e alle sale.", ...larga("corridoio") },
+  { nome: "Il foyer", testo: stanza("Il foyer").testo, ...larga("foyer") },
+  stanza("Gli studi"),
+  stanza("Gli spogliatoi"),
+  stanza("La sauna"),
+];
+// Contati dalle foto del 09/12/2026 (i tapis roulant dalla foto del sito attuale): da confermare con lo studio.
+const ATTREZZI = [
+  [6, "rack con bilanciere e dischi"],
+  [2, "stazioni ai cavi, una doppia regolabile"],
+  [3, "macchine isotoniche Selection"],
+  [3, "tapis roulant Skillmill"],
+  [3, "rastrelliere di manubri"],
+  [6, "panche regolabili"],
+  [2, "panche per la schiena"],
+];
 const sezStudio = `<section class="sezione" id="studio" aria-labelledby="studio-t">
 ${sezTesta(4, "studio", "Lo studio")}
 <dl class="numeri">${d.STUDIO_NUMERI.map(
   (n) =>
     `<div><dt><span class="cifra">${n.cifra}</span>${n.unita ? ` <span class="unita">${n.unita}</span>` : ""}</dt><dd>${esc(n.testo)}</dd></div>`,
 ).join("")}</dl>
-<div class="stanze">${stanze
-  .map(
-    (s, i) =>
-      `<article class="stanza${s.img ? "" : " senza-foto"}${i === 0 ? " larga" : ""}">${
-        s.img
-          ? `<img src="${rel(s.img)}" srcset="${rel(s.srcSet)}" sizes="${i === 0 ? "(min-width: 1280px) 1200px, 92vw" : "(min-width: 900px) 46vw, 92vw"}" alt=""${dim(s.img)} loading="lazy">`
-          : ""
-      }<h3>${esc(s.nome)}</h3><p>${esc(s.testo)}</p></article>`,
-  )
-  .join("")}</div>
+<div class="stanze">${SPAZI.map(
+  (s, i) =>
+    `<article class="stanza${s.img ? "" : " senza-foto"}${i === 0 ? " larga" : ""}">${
+      s.img
+        ? `<img src="${rel(s.img)}" srcset="${rel(s.srcSet)}" sizes="${i === 0 ? "(min-width: 1280px) 790px, (min-width: 900px) 62vw, 92vw" : "(min-width: 1280px) 390px, (min-width: 900px) 30vw, 92vw"}" alt=""${dim(s.img)} loading="lazy">`
+        : ""
+    }<h3>${esc(s.nome)}</h3><p>${esc(s.testo)}</p></article>`,
+).join("")}</div>
+<div class="attrezzi">
+<header class="attrezzi-testa"><h3>L'attrezzatura</h3>${technogym}</header>
+<ul class="attrezzi-lista">${ATTREZZI.map(([n, t]) => `<li><span class="cifra">${n}</span> ${esc(t)}</li>`).join("")}</ul>
+<p>E poi kettlebell, un sacco da boxe, elastici, palle mediche e gli attrezzi piccoli sugli scaffali.</p>
+</div>
 </section>`;
 
 // 6. Le persone.
@@ -299,20 +306,16 @@ ${GRUPPI.map(
 ).join("\n")}
 </section>`;
 
-// 7. Instagram: otto reel del profilo, con l'audio.
+// 7. Instagram: quattro reel del profilo, con l'audio e con la copertina scelta da Noura.
 const REEL = [
-  ["DgDpD3xR5vA", "Il tilt pelvico anteriore"],
   ["DfPJl06NjnT", "Piedi che collassano verso l'interno"],
   ["DTiiC0TiAd6", "Stabilità e controllo sugli sci"],
-  ["DecaE0oR9aR", "Poca mobilità della caviglia"],
-  ["DVg0Y5NCDSw", "L'impugnatura nella panca piana"],
   ["DaTThVMxwAr", "Le anche dopo i trent'anni"],
   ["DfVPR_LtwC6", "Stacchi e mal di schiena"],
-  ["DgVpPOTxrzB", "Il kinesio taping per la spalla"],
 ];
 const sezInstagram = `<section class="sezione" id="instagram" aria-labelledby="instagram-t">
 ${sezTesta(6, "instagram", "Su Instagram")}
-<p class="t-lead">Sul profilo <a href="${C.instagram}" rel="noopener">@noura_training</a> i trainer spiegano esercizi ed errori comuni. Eccone otto, con l'audio.</p>
+<p class="t-lead">Sul profilo <a href="${C.instagram}" rel="noopener">@noura_training</a> i trainer spiegano esercizi ed errori comuni. Eccone quattro, con l'audio.</p>
 <ul class="reel-lista">${REEL.map(
   ([c, t]) =>
     `<li class="reel"><video controls preload="none" playsinline poster="media/reel/${c}.jpg" width="480" height="854" aria-label="${esc(t)}"><source src="media/reel/${c}.mp4" type="video/mp4"></video><p class="reel-t">${esc(t)}</p><a href="https://www.instagram.com/reel/${c}/" rel="noopener">Apri su Instagram<span class="vh">: ${esc(t)}</span></a></li>`,

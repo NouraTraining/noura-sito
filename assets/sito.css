@@ -120,17 +120,7 @@ b, strong { color: var(--inchiostro); font-weight: 600; }
 .oblo { position: absolute; inset: 9%; border-radius: 50%; clip-path: circle(50% at 50% 50%); background: var(--incasso); }
 .oblo figure { position: absolute; inset: 0; margin: 0; opacity: 0; transition: opacity 600ms ease; }
 .oblo figure.attivo { opacity: 1; }
-.oblo video, .oblo img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.ferma {
-  position: absolute; right: 0; bottom: 20px;
-  display: grid; place-items: center; width: 44px; height: 44px;
-  background: var(--carta); border: 1px solid var(--filo-2); border-radius: 4px; color: var(--inchiostro); cursor: pointer;
-}
-.ferma:hover { border-color: var(--inchiostro); }
-.ferma svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
-.ferma .i-avvia { display: none; }
-.ferma[data-fermo="1"] .i-avvia { display: block; }
-.ferma[data-fermo="1"] .i-pausa { display: none; }
+.oblo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 
 .capitolo { min-height: calc(100svh - var(--testa)); display: flex; flex-direction: column; justify-content: center; padding: 10svh 0 10svh 24px; max-width: 36rem; position: relative; }
 .capitolo::before { content: ""; position: absolute; left: 0; top: 50%; width: 3px; height: 0; background: var(--lime); transform: translateY(-50%); transition: height 300ms ease; }
@@ -154,15 +144,14 @@ b, strong { color: var(--inchiostro); font-weight: 600; }
     background: var(--carta); border-bottom: 1px solid var(--filo);
   }
   .quadrante { width: auto; height: 100%; max-width: 100%; }
-  .ferma { right: var(--margine); bottom: 8px; }
   .capitolo { min-height: 52svh; padding: 40px 0 40px 20px; }
   .apertura { padding: 28px 0 40px; }
   .capitolo.attivo:not(.apertura)::before { height: 5rem; }
 }
 
 /* Sezioni numerate. */
-.sezione { max-width: var(--max); margin: 0 auto; padding: clamp(80px, 11vw, 150px) var(--margine) 0; }
-.sez-testa { display: flex; align-items: baseline; gap: 18px; border-top: 1px solid var(--inchiostro); padding-top: 18px; margin-bottom: 36px; }
+.sezione { max-width: var(--max); margin: 0 auto; padding: clamp(64px, 8vw, 112px) var(--margine) 0; }
+.sez-testa { display: flex; align-items: baseline; gap: 18px; border-top: 1px solid var(--inchiostro); padding-top: 18px; margin-bottom: 28px; }
 .t-num { font-family: var(--f-titoli); color: var(--verde); font-size: 1.15rem; line-height: 1; }
 .sez-testa h2 { font-size: clamp(1.9rem, 3.4vw, 2.8rem); }
 
@@ -228,41 +217,60 @@ b, strong { color: var(--inchiostro); font-weight: 600; }
 
 /* 3. Servizi. */
 .servizi { list-style: none; margin: 0; padding: 0; }
-.servizio { display: grid; grid-template-columns: 3rem minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; padding: 32px 0; border-top: 1px solid var(--filo); }
+.servizio { display: grid; grid-template-columns: 3rem minmax(0, 1fr) minmax(0, 320px); gap: 32px; padding: 24px 0; border-top: 1px solid var(--filo); align-items: start; }
 .servizio h3 { font-size: 1.6rem; margin-bottom: 6px; }
 .servizio p:last-child { margin: 0; max-width: 34rem; }
-.servizio img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 2px; }
+.servizio img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; }
 @media (max-width: 899px) {
   .servizio { grid-template-columns: 2rem minmax(0, 1fr); gap: 16px; }
   .servizio img { grid-column: 2; }
 }
 
 /* 4. Studio. */
-.numeri { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0 0 64px; }
+.numeri { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; margin: 0 0 44px; }
 .numeri div { border-top: 1px solid var(--filo-2); padding-top: 16px; }
 .numeri dt { color: var(--inchiostro); }
 .cifra { font-family: var(--f-titoli); font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1; }
 .unita { font-family: var(--f-titoli); font-size: 1.15rem; }
 .numeri dd { margin: 10px 0 0; }
-.stanze { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 32px; }
-.stanza.larga { grid-column: 1 / -1; }
-.stanza img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; margin-bottom: 16px; }
-.stanza h3 { font-size: 1.4rem; margin-bottom: 8px; }
-.stanza p { max-width: 36rem; margin: 0; }
-.senza-foto { align-self: start; border-top: 1px solid var(--filo-2); padding-top: 16px; }
+.stanze { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px 24px; }
+.stanza.larga { grid-column: span 2; grid-row: span 2; }
+.stanza img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 2px; margin-bottom: 12px; }
+.stanza.larga img { aspect-ratio: auto; height: calc(100% - 5.6rem); min-height: 280px; }
+.stanza h3 { font-size: 1.25rem; margin-bottom: 6px; }
+.stanza p { max-width: 36rem; margin: 0; font-size: 16px; }
+.senza-foto { align-self: start; border-top: 1px solid var(--filo-2); padding-top: 14px; }
+.attrezzi { margin-top: 56px; border-top: 1px solid var(--filo-2); padding-top: 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 16px 48px; }
+.attrezzi-testa { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; }
+.attrezzi-testa h3 { font-size: 1.4rem; }
+.attrezzi-testa svg { width: 132px; height: auto; fill: var(--inchiostro); }
+.attrezzi-testa .tg-fondo { fill: var(--carta); }
+.attrezzi-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; }
+.attrezzi-lista li { display: flex; align-items: baseline; gap: 14px; padding: 10px 0; border-bottom: 1px solid var(--filo); color: var(--inchiostro); }
+.attrezzi-lista .cifra { font-size: 1.6rem; min-width: 1.4ch; }
+.attrezzi > p { grid-column: 2; margin: 6px 0 0; }
 @media (max-width: 899px) {
   .numeri { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stanze { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 16px; }
+  .stanza.larga { grid-row: auto; }
+  .stanza.larga img { aspect-ratio: 3 / 2; height: auto; min-height: 0; }
+  .attrezzi { grid-template-columns: minmax(0, 1fr); }
+  .attrezzi > p { grid-column: 1; }
+}
+@media (max-width: 599px) {
   .stanze { grid-template-columns: minmax(0, 1fr); }
+  .stanza.larga { grid-column: auto; }
+  .attrezzi-lista { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* 5. Persone. */
-.citazione { margin: 0 0 56px; max-width: 48rem; }
+.citazione { margin: 0 0 40px; max-width: 48rem; }
 .citazione blockquote { margin: 0; }
 .citazione p { font-family: var(--f-voce); font-style: italic; font-weight: 400; font-size: clamp(1.9rem, 3.8vw, 3.1rem); line-height: 1.15; color: var(--inchiostro); margin: 0; }
 .citazione figcaption { margin-top: 16px; font-size: 15px; }
-.foto-team { display: block; width: 100%; border-radius: 2px; margin-bottom: 40px; }
-.gruppo h3 { font-size: 1.35rem; margin: 48px 0 24px; padding-top: 14px; border-top: 1px solid var(--filo); }
-.persone { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 36px 24px; }
+.foto-team { display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: 50% 62%; border-radius: 2px; margin-bottom: 32px; }
+.gruppo h3 { font-size: 1.35rem; margin: 36px 0 20px; padding-top: 14px; border-top: 1px solid var(--filo); }
+.persone { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 28px 20px; }
 .persona img, .ritratto-vuoto { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 2px; background: var(--incasso); }
 .persona h4 { font-size: 1.15rem; margin: 12px 0 2px; }
 .ruolo { font-size: 15px; color: var(--testo-2); margin: 0; }
@@ -274,7 +282,7 @@ b, strong { color: var(--inchiostro); font-weight: 600; }
 }
 
 /* 6. Instagram. */
-.reel-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px 20px; }
+.reel-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 20px; max-width: 1000px; }
 /* Il testo nascosto per gli screen reader resta dentro la lista che scorre. */
 .reel { position: relative; }
 .reel video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; background: var(--inchiostro); border-radius: 4px; }

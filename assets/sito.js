@@ -1,10 +1,9 @@
 // Noura · sito. Tre cose sole: il quadrante dell'ora, il cerchio delle sette domande, il messaggio per WhatsApp.
 (() => {
-  const ridotto = matchMedia("(prefers-reduced-motion: reduce)");
   const largo = matchMedia("(min-width: 900px)");
   const risposte = [];
 
-  // 1. L'ora: il capitolo che si sta leggendo decide il video nell'oblò; l'arco lime segna «adesso».
+  // 1. L'ora: il capitolo che si sta leggendo decide la foto nell'oblò; l'arco lime segna «adesso».
   const ora = document.querySelector("[data-ora]");
   if (ora) {
     const capitoli = [...ora.querySelectorAll("[data-capitolo]")];
@@ -12,30 +11,11 @@
     const palco = ora.querySelector(".ora-palco");
     const archi = [...ora.querySelectorAll(".arco, .arco-bordo")];
     const punto = ora.querySelector(".adesso");
-    const ferma = ora.querySelector(".ferma");
     const R = 96;
     const CIRC = 2 * Math.PI * R;
     let attivo = 0;
-    let inVista = false;
-    let fermo = ridotto.matches;
     let inAttesa = false;
 
-    const video = (i) => figure[i] && figure[i].querySelector("video");
-    const suona = () => {
-      figure.forEach((_, i) => {
-        const v = video(i);
-        if (!v) return;
-        if (i === attivo && inVista && !fermo) {
-          v.muted = true;
-          const p = v.play();
-          if (p) p.catch(() => {});
-        } else if (!v.paused) v.pause();
-      });
-    };
-    const aggiornaFerma = () => {
-      ferma.dataset.fermo = fermo ? "1" : "0";
-      ferma.setAttribute("aria-label", fermo ? "Avvia i video" : "Ferma i video");
-    };
     const lineaLettura = () => {
       if (largo.matches) return innerHeight * 0.5;
       const fondo = palco.getBoundingClientRect().bottom;
@@ -60,7 +40,6 @@
         attivo = i;
         figure.forEach((f, k) => f.classList.toggle("attivo", k === i));
         capitoli.forEach((c, k) => c.classList.toggle("attivo", k === i));
-        suona();
       }
     };
     const chiedi = () => {
@@ -71,21 +50,6 @@
     };
     addEventListener("scroll", chiedi, { passive: true });
     addEventListener("resize", chiedi);
-    new IntersectionObserver(([e]) => {
-      inVista = e.isIntersecting;
-      suona();
-    }).observe(palco);
-    ferma.addEventListener("click", () => {
-      fermo = !fermo;
-      aggiornaFerma();
-      suona();
-    });
-    ridotto.addEventListener("change", () => {
-      fermo = ridotto.matches;
-      aggiornaFerma();
-      suona();
-    });
-    aggiornaFerma();
     calcola();
   }
 

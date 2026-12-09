@@ -7,34 +7,6 @@
 520,
 347
 ],
-"foyer-1000.webp": [
-1000,
-667
-],
-"foyer-800.webp": [
-800,
-534
-],
-"hero-1400.webp": [
-1400,
-1385
-],
-"hero-640.webp": [
-640,
-633
-],
-"hero-960.webp": [
-960,
-950
-],
-"macchina-520.webp": [
-520,
-520
-],
-"macchina-900.webp": [
-900,
-900
-],
 "massaggi-1000.webp": [
 1000,
 667
@@ -42,14 +14,6 @@
 "massaggi-520.webp": [
 520,
 347
-],
-"massaggi-giardino-1400.webp": [
-1400,
-788
-],
-"massaggi-giardino-900.webp": [
-900,
-506
 ],
 "osteopatia-1400.webp": [
 1400,
@@ -183,14 +147,6 @@
 640,
 854
 ],
-"palestra-1000.webp": [
-1000,
-667
-],
-"palestra-800.webp": [
-800,
-534
-],
 "precision-520.webp": [
 520,
 609
@@ -198,6 +154,78 @@
 "precision-900.webp": [
 900,
 1053
+],
+"q-goniometro-1000.webp": [
+1000,
+1000
+],
+"q-goniometro-1400.webp": [
+1400,
+1400
+],
+"q-goniometro-640.webp": [
+640,
+640
+],
+"q-ingresso-1000.webp": [
+1000,
+1000
+],
+"q-ingresso-1400.webp": [
+1400,
+1400
+],
+"q-ingresso-640.webp": [
+640,
+640
+],
+"q-lavagna-1000.webp": [
+1000,
+1000
+],
+"q-lavagna-1400.webp": [
+1400,
+1400
+],
+"q-lavagna-640.webp": [
+640,
+640
+],
+"q-tavolo-1000.webp": [
+1000,
+1000
+],
+"q-tavolo-1400.webp": [
+1400,
+1400
+],
+"q-tavolo-640.webp": [
+640,
+640
+],
+"q-uscita-1000.webp": [
+1000,
+1000
+],
+"q-uscita-1400.webp": [
+1400,
+1400
+],
+"q-uscita-640.webp": [
+640,
+640
+],
+"q-volta-1000.webp": [
+1000,
+1000
+],
+"q-volta-1400.webp": [
+1400,
+1400
+],
+"q-volta-640.webp": [
+640,
+640
 ],
 "rieducazione-520.webp": [
 520,
@@ -207,6 +235,38 @@
 728,
 802
 ],
+"s-corridoio-1400.webp": [
+1400,
+933
+],
+"s-corridoio-800.webp": [
+800,
+533
+],
+"s-foyer-1400.webp": [
+1400,
+933
+],
+"s-foyer-800.webp": [
+800,
+533
+],
+"s-sala-1400.webp": [
+1400,
+933
+],
+"s-sala-800.webp": [
+800,
+533
+],
+"s-volta-1400.webp": [
+1400,
+933
+],
+"s-volta-800.webp": [
+800,
+533
+],
 "spogliatoio-1000.webp": [
 1000,
 667
@@ -214,14 +274,6 @@
 "spogliatoio-800.webp": [
 800,
 534
-],
-"squat-1430.webp": [
-1430,
-1114
-],
-"squat-800.webp": [
-800,
-623
 ],
 "team-1600.webp": [
 1600,
